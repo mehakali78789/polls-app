@@ -1,0 +1,4 @@
+.pg_service.conf
+.my_pgpass
+/polls/__pychache__/
+/mysite/__pychache__/
